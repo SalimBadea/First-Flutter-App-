@@ -56,8 +56,8 @@ class DefaultTextField extends StatelessWidget {
           return '$validate field required';
         } else {
           if (labelText == 'Password') {
-            if (controller.text.length < 5) {
-              return 'password must 8 ';
+            if (controller.text.length < 8) {
+              return 'password must be 8 characters';
             }
           }else if(labelText == 'Email Address'){
             if(!controller.text.contains("@")){

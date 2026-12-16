@@ -70,7 +70,9 @@ class _LoginScreenState extends State<LoginScreen> {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => UsersScreen(email: emailController.text.toString(), password: passwordController.text.toString()),
+                              builder: (context) => UsersScreen(
+                                email: emailController.text.toString(),
+                                password: passwordController.text.toString()),
                             ),
                           );
                         }
